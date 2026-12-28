@@ -46,6 +46,7 @@ Hey, I'm Hasan, a software developer from Istanbul with a fresh Computer Enginee
 
 Small fixes in packages other people use. These got merged:
 
+- [tortoise-orm](https://github.com/tortoise/tortoise-orm/pull/2496) left its SQLite connection stuck when saving a transaction failed
 - [hive_ce](https://github.com/IO-Design-Team/hive_ce/pull/459) could let its database file keep growing after one failed cleanup
 - [yaml_writer](https://github.com/gmpassos/yaml_writer/pull/11) wrote some keys in a way that couldn't be read back
 - [connection-string](https://github.com/vitaly-t/connection-string/pull/57) read some database addresses wrong and never told you
