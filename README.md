@@ -67,7 +67,7 @@ Small fixes in packages other people use.
       <b><a href="https://github.com/gmpassos/yaml_writer/pull/11">yaml_writer</a></b><br>
       It wrote some keys in a way that couldn't be read back.
     </td>
-    <td width="46%" valign="top">
+    <td width="46%" valign="middle">
       <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ahasntezcan+-user%3Ahasntezcan"><img src="images/open-source.svg" alt="12 pull requests merged in 10 projects: tortoise-orm, drift, magicast, hive_ce (2), export-to-csv, connection-string, money2, xml2json, yaml_writer and isolate_channel (2)" width="100%"></a>
     </td>
   </tr>
