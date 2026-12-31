@@ -44,33 +44,11 @@ Hey, I'm Hasan, a software developer from Istanbul with a fresh Computer Enginee
 
 ### Open source
 
-Small fixes in packages other people use.
+Small fixes in packages other people use. Each card opens the fix.
 
-<table>
-  <tr>
-    <td width="54%" valign="top">
-      <b><a href="https://github.com/tortoise/tortoise-orm/pull/2496">tortoise-orm</a></b><br>
-      Its SQLite connection got stuck when saving a transaction failed.
-      <br><br>
-      <b><a href="https://github.com/unjs/magicast/pull/205">magicast</a></b><br>
-      It threw an error at any negative number.
-      <br><br>
-      <b><a href="https://github.com/IO-Design-Team/hive_ce/pull/459">hive_ce</a></b><br>
-      Its database file could keep growing after one failed cleanup.
-      <br><br>
-      <b><a href="https://github.com/vitaly-t/connection-string/pull/57">connection-string</a></b><br>
-      It read some database addresses wrong and never told you.
-      <br><br>
-      <b><a href="https://github.com/onepub-dev/money.dart/pull/105">money2</a></b><br>
-      It couldn't read amounts in 11 currencies.
-      <br><br>
-      <b><a href="https://github.com/gmpassos/yaml_writer/pull/11">yaml_writer</a></b><br>
-      It wrote some keys in a way that couldn't be read back.
-    </td>
-    <td width="46%" valign="middle">
-      <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ahasntezcan+-user%3Ahasntezcan"><img src="images/open-source.svg" alt="12 pull requests merged in 10 projects: tortoise-orm, drift, magicast, hive_ce (2), export-to-csv, connection-string, money2, xml2json, yaml_writer and isolate_channel (2)" width="100%"></a>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/unjs/magicast/pull/205"><img src="images/oss-magicast.svg" width="410" alt="magicast: Edits config files from code. It failed on negative numbers. 400M downloads a month."></a>
+<a href="https://github.com/mrodrig/doc-path/pull/49"><img src="images/oss-doc-path.svg" width="410" alt="doc-path: Finds nested values by path. It broke keys with a backslash. 10M downloads a month."></a>
+<a href="https://github.com/tortoise/tortoise-orm/pull/2496"><img src="images/oss-tortoise-orm.svg" width="410" alt="tortoise-orm: A database library for Python. A failed save could lose later ones. 670k downloads a month."></a>
+<a href="https://github.com/IO-Design-Team/hive_ce/pull/459"><img src="images/oss-hive_ce.svg" width="410" alt="hive_ce: A database for Flutter apps. It could stop cleaning up its file. 1.4M downloads a month."></a>
 
-[See all of them →](https://github.com/pulls?q=is%3Apr+author%3Ahasntezcan+-user%3Ahasntezcan)
+Also in [drift](https://github.com/simolus3/drift/pull/3993), [export-to-csv](https://github.com/alexcaza/export-to-csv/pull/124), [connection-string](https://github.com/vitaly-t/connection-string/pull/57), [money2](https://github.com/onepub-dev/money.dart/pull/105), [xml2json](https://github.com/shamblett/xml2json/pull/79), [yaml_writer](https://github.com/gmpassos/yaml_writer/pull/11) and [isolate_channel](https://github.com/IO-Design-Team/isolate_channel/pull/4). [See all →](https://github.com/pulls?q=is%3Apr+author%3Ahasntezcan+-user%3Ahasntezcan)
